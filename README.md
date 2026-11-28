@@ -45,4 +45,4 @@ Rscript combine_gels.R "data/samples_827.csv"
 
 Each script lists its options with `--help`.
 
-See also[DOCUMENTATION.md](DOCUMENTATION.md)
+See also [DOCUMENTATION.md](DOCUMENTATION.md)
