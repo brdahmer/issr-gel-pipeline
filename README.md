@@ -47,3 +47,5 @@ Rscript combine_gels.R "data/samples_827.csv"
 See `--help`.
 
 See also **[DOCUMENTATION.md](DOCUMENTATION.md)**.
+
+For an interactive overview of how the three steps fit together, open the **[pipeline map](https://brdahmer.github.io/issr-gel-pipeline/docs/issr-gel-pipeline-map.html)**.
